@@ -5,4 +5,4 @@
 ## 2：SMP2020比赛资料
 1. [smp2020比赛官网简介](https://smp2020.aconf.cn/smp.html)
 ## 3: nlp-文本纠错相关资料
-[基于BERT文本纠错最新研究](https://blog.csdn.net/weixin_43145361/article/details/106630992)
+1. [基于BERT文本纠错最新研究](https://blog.csdn.net/weixin_43145361/article/details/106630992)
