@@ -1,3 +1,5 @@
 ## 1：nlp-对话跟踪资料
 1. [对话状态跟踪（Dialogue State Tracking, DST）博客介绍](https://blog.csdn.net/c9yv2cf9i06k2a9e/article/details/107328326)
 2. [对话状态跟踪对应的PPT讲解-基于MRC框架和Wide-Deep模型](https://www.bilibili.com/video/BV1ha4y1Y7x1)
+## 2：SMP2020比赛资料
+[smp2020比赛官网简介](https://smp2020.aconf.cn/smp.html)
