@@ -2,8 +2,9 @@
 1. [对话状态跟踪（Dialogue State Tracking, DST）博客介绍](https://blog.csdn.net/c9yv2cf9i06k2a9e/article/details/107328326)
 2. [对话状态跟踪对应的PPT讲解-基于MRC框架和Wide-Deep模型](https://www.bilibili.com/video/BV1ha4y1Y7x1)
 3. [对话跟踪对应的学术文章《An End-to-End Dialogue State Tracking System with Machine Reading Comprehension and Wide & Deep Classification》](https://arxiv.org/abs/1912.09297)
-## 2：SMP2020比赛资料
+## 2：2020各种比赛资料
 1. [smp2020比赛官网简介](https://smp2020.aconf.cn/smp.html)
+2. [tianchi2020比赛官网](https://tianchi.aliyun.com/competition/gameList/activeList)
 ## 3: nlp-文本纠错资料
 1. [基于BERT文本纠错最新研究](https://blog.csdn.net/weixin_43145361/article/details/106630992)
 2. [立马上手的纠错工具使用](https://github.com/shibing624/pycorrector)
