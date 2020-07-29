@@ -6,5 +6,6 @@
 1. [smp2020比赛官网简介](https://smp2020.aconf.cn/smp.html)
 ## 3: nlp-文本纠错资料
 1. [基于BERT文本纠错最新研究](https://blog.csdn.net/weixin_43145361/article/details/106630992)
+2. [立马上手的纠错工具使用](https://github.com/shibing624/pycorrector)
 ## 4：百度分词工具LAC
 1. [百度LAC工具开源地址](https://github.com/baidu/lac)
