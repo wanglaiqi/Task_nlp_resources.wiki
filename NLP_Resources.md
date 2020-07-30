@@ -5,6 +5,7 @@
 ## 2：2020各种比赛资料
 1. [smp2020比赛官网简介](https://smp2020.aconf.cn/smp.html)
 2. [tianchi2020比赛官网](https://tianchi.aliyun.com/competition/gameList/activeList)
+3. [新官疫情相似句对判断解决方案top6](https://github.com/Ai-Light/rank6) 
 ## 3: nlp-文本纠错资料
 1. [基于BERT文本纠错最新研究](https://blog.csdn.net/weixin_43145361/article/details/106630992)
 2. [立马上手的纠错工具使用](https://github.com/shibing624/pycorrector)
