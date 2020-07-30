@@ -10,3 +10,5 @@
 2. [立马上手的纠错工具使用](https://github.com/shibing624/pycorrector)
 ## 4：百度分词工具LAC
 1. [百度LAC工具开源地址](https://github.com/baidu/lac)
+## 5：基于MRC的槽位信息抽取资料
+1. [搜狗sougou机器阅读理解工具箱](https://github.com/sogou/SogouMRCToolkit)
