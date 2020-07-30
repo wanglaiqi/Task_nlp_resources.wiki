@@ -12,3 +12,5 @@
 1. [百度LAC工具开源地址](https://github.com/baidu/lac)
 ## 5：基于MRC的槽位信息抽取资料
 1. [搜狗sougou机器阅读理解工具箱](https://github.com/sogou/SogouMRCToolkit)
+## 6：深度学习学习资料
+1. [tensorflow2.0深度学习中文版](链接: https://pan.baidu.com/s/1Wy5X262B8eZ4Ob9Beqb7Lw 提取码: gcjw)
