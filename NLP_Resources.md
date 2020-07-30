@@ -14,3 +14,6 @@
 1. [搜狗sougou机器阅读理解工具箱](https://github.com/sogou/SogouMRCToolkit)
 ## 6：深度学习学习资料
 1. [tensorflow2.0深度学习中文版](链接: https://pan.baidu.com/s/1Wy5X262B8eZ4Ob9Beqb7Lw 提取码: gcjw)
+2. [PyTorch官方教程中文版](链接: https://pan.baidu.com/s/1FhASb4yMpo7TmKtjoBpd8g 提取码: i9f2) 
+3. [python深度学习中文版](链接: https://pan.baidu.com/s/1aB_p4uT4h7Jo58Gs6gYVlA 提取码: y9eq) 
+4. [opencv+4.1官方教程中文版](链接: https://pan.baidu.com/s/1idSqnfTrPEl6bz1s_zUDdg 提取码: sn9i) 
