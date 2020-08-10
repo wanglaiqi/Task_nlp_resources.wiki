@@ -21,3 +21,5 @@
 ## 7: Bert系列模型介绍
 1. [RoBert萝卜塔模型介绍及使用](https://github.com/ymcui/Chinese-BERT-wwm)
 2. [roberta_zh资源介绍和下载](https://github.com/brightmart/roberta_zh) 
+## 8: 补全类文章资料
+1. [补全类文章](https://arxiv.org/pdf/2008.02879.pdf)
