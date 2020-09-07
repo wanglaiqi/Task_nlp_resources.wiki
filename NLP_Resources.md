@@ -13,6 +13,7 @@
 1. [百度LAC工具开源地址](https://github.com/baidu/lac)
 ## 5：基于MRC的槽位信息抽取资料
 1. [搜狗sougou机器阅读理解工具箱](https://github.com/sogou/SogouMRCToolkit)
+2. [香侬科技用MRC框架解决各类NLP任务](https://www.bilibili.com/video/BV1ca4y1i7y1/?spm_id_from=333.788.videocard.12)
 ## 6：深度学习学习资料
 1. [tensorflow2.0深度学习中文版](链接: https://pan.baidu.com/s/1Wy5X262B8eZ4Ob9Beqb7Lw 提取码: gcjw)
 2. [PyTorch官方教程中文版](链接: https://pan.baidu.com/s/1FhASb4yMpo7TmKtjoBpd8g 提取码: i9f2) 
