@@ -25,3 +25,5 @@
 2. [roberta_zh资源介绍和下载](https://github.com/brightmart/roberta_zh) 
 ## 8: 补全类文章资料
 1. [补全类文章](https://arxiv.org/pdf/2008.02879.pdf)
+## 9: 数据增强方法
+1. [数据增强方法介绍](https://github.com/quincyliang/nlp-data-augmentation)
