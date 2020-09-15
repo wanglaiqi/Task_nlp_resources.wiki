@@ -29,3 +29,5 @@
 1. [数据增强方法介绍](https://github.com/quincyliang/nlp-data-augmentation)
 ## 10: 实体识别学习资料
 1. [Flat-Lattice-Transformer](https://github.com/LeeSureman/Flat-Lattice-Transformer)
+## 11: 中控意图理解资料
+1. [小爱中控意图理解](https://live.bilibili.com/21887724)
