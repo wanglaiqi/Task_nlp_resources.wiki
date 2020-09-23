@@ -20,6 +20,8 @@
 2. [PyTorch官方教程中文版](链接: https://pan.baidu.com/s/1FhASb4yMpo7TmKtjoBpd8g 提取码: i9f2) 
 3. [python深度学习中文版](链接: https://pan.baidu.com/s/1aB_p4uT4h7Jo58Gs6gYVlA 提取码: y9eq) 
 4. [opencv+4.1官方教程中文版](链接: https://pan.baidu.com/s/1idSqnfTrPEl6bz1s_zUDdg 提取码: sn9i) 
+5. [Deep-Learning-Pytorch](https://github.com/ShusenTang/Dive-into-DL-PyTorch)
+6. [Deep-Learning-Pytorch2](https://tangshusen.me/Dive-into-DL-PyTorch/#/)
 ## 7: Bert系列模型介绍
 1. [RoBert萝卜塔模型介绍及使用](https://github.com/ymcui/Chinese-BERT-wwm)
 2. [roberta_zh资源介绍和下载](https://github.com/brightmart/roberta_zh) 
