@@ -33,3 +33,5 @@
 1. [Flat-Lattice-Transformer](https://github.com/LeeSureman/Flat-Lattice-Transformer)
 ## 11: 中控意图理解资料
 1. [小爱中控意图理解](https://live.bilibili.com/21887724)
+## 11: nlp资源库
+1. [NLP民工资源库](https://github.com/fighting41love/funNLP)
