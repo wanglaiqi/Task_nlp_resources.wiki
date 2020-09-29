@@ -37,3 +37,5 @@
 1. [NLP民工资源库](https://github.com/fighting41love/funNLP)
 ## 12: 中文阅读理解数据集
 1. [中文阅读理解数据集](https://github.com/ymcui/Chinese-RC-Datasets)
+## 13： 正则表达式的相关知识
+1. [正则表达式内容](https://github.com/ziishaned/learn-regex/blob/master/translations/README-cn.md)
