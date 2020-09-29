@@ -35,3 +35,5 @@
 1. [小爱中控意图理解](https://live.bilibili.com/21887724)
 ## 11: nlp资源库
 1. [NLP民工资源库](https://github.com/fighting41love/funNLP)
+## 12: 中文阅读理解数据集
+1. [中文阅读理解数据集](https://github.com/ymcui/Chinese-RC-Datasets)
