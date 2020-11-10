@@ -42,3 +42,5 @@
 1. [正则表达式内容](https://github.com/ziishaned/learn-regex/blob/master/translations/README-cn.md)
 ## 14: 训练好的word2vec资料
 1. [一系列训练好的word2vec模型](https://github.com/Embedding/Chinese-Word-Vectors)
+## 15: 信息抽取系列文章
+1. [信息抽取的资料汇总](https://github.com/loujie0822/DeepIE)
