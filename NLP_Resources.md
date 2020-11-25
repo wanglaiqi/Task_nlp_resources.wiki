@@ -27,6 +27,8 @@
 ## 7: Bert系列模型介绍
 1. [RoBert萝卜塔模型介绍及使用](https://github.com/ymcui/Chinese-BERT-wwm)
 2. [roberta_zh资源介绍和下载](https://github.com/brightmart/roberta_zh) 
+3. [追一科技提供的roberta_tiny的模型](https://github.com/ZhuiyiTechnology/pretrained-models)
+4. [CLUEbenchmark提供的roberta-tiny家族](https://github.com/CLUEbenchmark/CLUEPretrainedModels)
 ## 8: 补全类文章资料
 1. [补全类文章](https://arxiv.org/pdf/2008.02879.pdf)
 ## 9: 数据增强方法
