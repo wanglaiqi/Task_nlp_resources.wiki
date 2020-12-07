@@ -30,6 +30,7 @@
 3. [追一科技提供的roberta_tiny的模型](https://github.com/ZhuiyiTechnology/pretrained-models)
 4. [CLUEbenchmark提供的roberta-tiny家族](https://github.com/CLUEbenchmark/CLUEPretrainedModels)
 5. [ganBert的模型链接](https://github.com/BUAAw-ML/ganbert_origin)
+6. [macBert模型链接](https://github.com/ymcui/MacBERT#Download)
 ## 8: 补全类文章资料
 1. [补全类文章](https://arxiv.org/pdf/2008.02879.pdf)
 ## 9: 数据增强方法
