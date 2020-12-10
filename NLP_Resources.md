@@ -49,3 +49,6 @@
 1. [一系列训练好的word2vec模型](https://github.com/Embedding/Chinese-Word-Vectors)
 ## 15: 信息抽取系列文章
 1. [信息抽取的资料汇总](https://github.com/loujie0822/DeepIE)
+## 16: EDA的相关技术
+1. [EDA的相关技术](https://github.com/Asia-Lee/EDA_NLP_for_Chinese)
+2. [数据增强技术](https://zhuanlan.zhihu.com/p/139742397)
