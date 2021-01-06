@@ -52,3 +52,5 @@
 ## 16: EDA的相关技术
 1. [EDA的相关技术](https://github.com/Asia-Lee/EDA_NLP_for_Chinese)
 2. [数据增强技术](https://zhuanlan.zhihu.com/p/139742397)
+## 17: Java版本的tensorflow资料
+1. [java版本的tensorflow资料](https://github.com/robrua/easy-bert)
