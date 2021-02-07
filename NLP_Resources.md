@@ -54,3 +54,5 @@
 2. [数据增强技术](https://zhuanlan.zhihu.com/p/139742397)
 ## 17: Java版本的tensorflow资料
 1. [java版本的tensorflow资料](https://github.com/robrua/easy-bert)
+## 18: GPT2生成的相关语料
+1. [GPT2用于生成的模型](https://github.com/YunwenTechnology/QueryGeneration)
