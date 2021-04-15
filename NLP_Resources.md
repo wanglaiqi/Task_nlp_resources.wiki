@@ -57,4 +57,5 @@
 1. [java版本的tensorflow资料](https://github.com/robrua/easy-bert)
 ## 18: GPT2生成的相关语料
 1. [GPT2用于生成的模型](https://github.com/YunwenTechnology/QueryGeneration)
-## 19: [各类面试题汇总](https://github.com/sladesha/Reflection_Summary)
+## 19: 各类面试题汇总
+1. [各类面试题汇总](https://github.com/sladesha/Reflection_Summary)
