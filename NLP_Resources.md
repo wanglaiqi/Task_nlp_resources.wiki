@@ -63,3 +63,5 @@
 1. [各类面试题汇总](https://github.com/sladesha/Reflection_Summary)
 ## 20: 生成式闲聊模型
 1. [清华大学做的中文对话预训练语言模型（中文GPT）](https://github.com/thu-coai/CDial-GPT)
+## 21: 指代补全模型
+[指代补全模型](https://github.com/liu-nlper/dialogue-utterance-rewriter)
