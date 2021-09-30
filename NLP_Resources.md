@@ -36,6 +36,7 @@
 1. [补全类文章](https://arxiv.org/pdf/2008.02879.pdf)
 ## 9: 数据增强方法
 1. [数据增强方法介绍](https://github.com/quincyliang/nlp-data-augmentation)
+2. [中文数据增强方法](https://github.com/425776024/nlpcda/)
 ## 10: 实体识别学习资料
 1. [Flat-Lattice-Transformer](https://github.com/LeeSureman/Flat-Lattice-Transformer)
 2. [基于BERT的命名实体识别](https://github.com/xuanzebi/BERT-CH-NER)
