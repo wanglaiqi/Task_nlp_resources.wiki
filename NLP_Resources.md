@@ -32,6 +32,7 @@
 5. [ganBert的模型链接](https://github.com/BUAAw-ML/ganbert_origin)
 6. [macBert模型链接](https://github.com/ymcui/MacBERT#Download)
 7. [金融领域的FinBERT](https://github.com/valuesimplex/FinBERT) 
+8. [各种预训练语言模型的讲解](https://www.cnblogs.com/nickchen121/p/15105048.html)
 ## 8: 补全类文章资料
 1. [补全类文章](https://arxiv.org/pdf/2008.02879.pdf)
 ## 9: 数据增强方法
@@ -65,4 +66,4 @@
 ## 20: 生成式闲聊模型
 1. [清华大学做的中文对话预训练语言模型（中文GPT）](https://github.com/thu-coai/CDial-GPT)
 ## 21: 指代补全模型
-[指代补全模型](https://github.com/liu-nlper/dialogue-utterance-rewriter)
+1. [指代补全模型](https://github.com/liu-nlper/dialogue-utterance-rewriter)
